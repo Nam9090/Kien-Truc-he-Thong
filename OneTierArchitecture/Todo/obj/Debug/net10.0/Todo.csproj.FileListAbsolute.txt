@@ -1,0 +1,4 @@
+C:\nam\kientrucvafthietke\OneTierArchitecture\Todo\obj\Debug\net10.0\Todo.GeneratedMSBuildEditorConfig.editorconfig
+C:\nam\kientrucvafthietke\OneTierArchitecture\Todo\obj\Debug\net10.0\Todo.AssemblyInfoInputs.cache
+C:\nam\kientrucvafthietke\OneTierArchitecture\Todo\obj\Debug\net10.0\Todo.AssemblyInfo.cs
+C:\nam\kientrucvafthietke\OneTierArchitecture\Todo\obj\Debug\net10.0\Todo.csproj.CoreCompileInputs.cache
